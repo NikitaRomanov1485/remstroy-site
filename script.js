@@ -1,6 +1,6 @@
 // ============ ОТПРАВКА В TELEGRAM ============
-const TG_TOKEN = '8979084313:AAEWRwO8uGjcO1lo4-FkWI0maxAuKYt-VEE';
-const TG_CHAT_ID = '7310945290';
+const TG_TOKEN = '8801496838:AAG7bIYCYjaYlXTmqTZc5aB6yI_-NsLsdms';
+const TG_CHAT_ID = '9268796938';
 
 function escapeHtml(str) {
   if (!str) return '';
